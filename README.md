@@ -1,6 +1,8 @@
 ## Information Artifact Ontology · Independent study guide
 
-[Open Information Artifact Ontology in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#information-artifact-ontology) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/iao/) · [Publisher resource](https://github.com/information-artifact-ontology/IAO)
+[Explore Information Artifact Ontology in WebVOWL](https://webvowl.thompsonaxiomata.com/#information-artifact-ontology) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/iao/) · [Publisher resource](https://github.com/information-artifact-ontology/IAO)
+
+v2026-03-30 · 2026-04-10 · IAO contributors. Main IAO OWL distribution. [Publisher download](https://raw.githubusercontent.com/information-artifact-ontology/IAO/v2026-03-30/iao.owl) Search the index by name or identifier. WebVOWL displays one neighborhood at a time.
 
 IAO models information entities. Distinguish a test report from the physical module it describes.
 
