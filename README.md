@@ -1,3 +1,21 @@
+## Information Artifact Ontology · Independent study guide
+
+[Open Information Artifact Ontology in Thompson Axiomata WebVOWL](https://webvowl.thompsonaxiomata.com/#information-artifact-ontology) · [Explore the Atlas record](https://thompsonaxiomata.com/atlas/record/iao/) · [Publisher resource](https://github.com/information-artifact-ontology/IAO)
+
+IAO models information entities. Distinguish a test report from the physical module it describes.
+
+```mermaid
+flowchart LR
+    A["Report"] -->|"is about"| B["Experiment"]
+    B -->|"produces"| C["Measurement"]
+```
+
+*Illustrative relationships in plain language. Consult the publisher for formal definitions and reuse terms.*
+
+This personal fork follows [information-artifact-ontology/IAO](https://github.com/information-artifact-ontology/IAO) at [`3006aedacb`](https://github.com/information-artifact-ontology/IAO/commit/3006aedacbf813ffd1d2ac15cda10766ca9ed388). The diagram and links are independent additions by [Thompson Axiomata](https://thompsonaxiomata.com/atlas/).
+
+---
+
 [![Powered by the ROBOT](https://img.shields.io/static/v1?label=Powered%20by&message=ROBOT&color=green&style=flat)](http://robot.obolibrary.org/)
 <a href="http://dashboard.obofoundry.org/dashboard/iao/dashboard.html"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FOBOFoundry%2Fobo-dash.github.io%2Fgh-pages%2Fdashboard%2Fcl%2Fdashboard-qc-badge.json" /></a>
 <a href="http://dashboard.obofoundry.org/dashboard/iao/dashboard.html"><img src="https://img.shields.io/endpoint?url=https%3A%2F%2Fraw.githubusercontent.com%2FOBOFoundry%2Fobo-dash.github.io%2Fgh-pages%2Fdashboard%2Fcl%2Fdashboard-score-badge.json" /></a>
